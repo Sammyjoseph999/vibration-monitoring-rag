@@ -34,7 +34,7 @@ On ten test questions, each with a known source:
 | Chunk text only | 90% | 90% | 90% |
 | Source name + chunk text | 100% | 100% | 100% |
 
-The one miss was a question about Fluke's products. The Fluke page rarely repeats the company name, so its chunks did not say whose products they described. Embedding the source name with each chunk fixed it. Ten hand-written questions are a small test; the notebook discusses the limits.
+The one miss was a question about Fluke's products. The Fluke page rarely repeats the company name, so its chunks did not say whose products they described. Embedding the source name with each chunk fixed it. Ten questions, written with a language model's help, are a small test; the notebook discusses the limits.
 
 Off-topic questions (a bread recipe, a football result) score below 0.15 similarity against the index and are declined without calling the generator.
 
